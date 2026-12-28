@@ -1,0 +1,19 @@
+# Gradle & Android build outputs
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+
+# Large on-device model files (exceed GitHub 100MB limit)
+model/
+*.litertlm
+*.litertlm.part*
+*.tflite
+*.task
+
+# Temporary screenshots & OS files
+device_screen*.png
+.DS_Store
