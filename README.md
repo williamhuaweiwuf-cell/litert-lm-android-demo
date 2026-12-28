@@ -42,3 +42,6 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
    adb shell "run-as com.demo.litertlm cat /proc/\$(pidof com.demo.litertlm)/maps | grep -iE 'libQnnHtp|libLiteRtDispatch|libOpenCL' | awk '{print \$NF}' | sort -u"
    ```
 3. **高通 NPU 核心温度监测**：读取 `/sys/class/thermal/thermal_zone*` 中 `nsphmx-0`（HMX 矩阵核心）与 `nsphvx-0`（HVX 向量核心）温度变化。
+
+## License
+本项目代码采用 [MIT License](LICENSE) 开源（模型权重遵循各自上游模型许可证，如 Apache-2.0）。
